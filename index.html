@@ -264,6 +264,17 @@ table.t .r{text-align:right}
 .prod{padding:14px 18px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 30px;gap:10px 12px;align-items:start}
 .prod .f label{font-size:12px}
 .grow,.bar2{cursor:pointer}.grow:hover{background:var(--hover)}
+.swc{position:relative}
+.swc .tex.roll{background:linear-gradient(180deg,var(--panel2),var(--hover));display:flex;align-items:center;justify-content:center;overflow:hidden}
+.swc .tex.roll::after{display:none}
+.swc .tex.roll i{position:relative;z-index:1;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,var(--panel2) 0 13px,rgba(0,0,0,.18) 13px 15px,transparent 15px),repeating-radial-gradient(circle,rgba(0,0,0,var(--go,.07)) 0 1px,transparent 1px 4px),var(--tc);box-shadow:0 2px 6px rgba(16,32,28,.18),inset 0 0 0 1px rgba(0,0,0,.08);margin-left:-56px}
+.swc .tex.roll s{position:absolute;left:50%;top:calc(50% + 21px);width:60px;height:14px;background:var(--tc);box-shadow:0 1px 3px rgba(16,32,28,.15),inset 0 0 0 1px rgba(0,0,0,.06);transform:translateX(-14px) skewX(-8deg);border-radius:0 2px 2px 0}
+.mdel{position:absolute;top:8px;right:8px;z-index:2;display:inline-flex;align-items:center;gap:4px;height:28px;min-width:28px;justify-content:center;padding:0 6px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--ink3);cursor:pointer;font:inherit;font-size:12px;font-weight:600;opacity:0;transition:opacity .15s}
+.mdel .i{width:15px;height:15px}
+.swc:hover .mdel,.mrow:hover .mdel,.mdel:focus,.mdel.sure{opacity:1}
+.mdel:hover,.mdel.sure{color:var(--bad);border-color:var(--bad)}
+.mrow .mdel{position:static}
+@media(hover:none){.mdel{opacity:1}}
 .swc,.mrow{cursor:pointer}.swc:hover{border-color:var(--line2);box-shadow:0 4px 14px rgba(16,32,28,.08)}
 .hist{display:flex;flex-direction:column;gap:2px}.hist div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
 .sbtn{display:inline-flex}
