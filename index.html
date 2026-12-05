@@ -265,6 +265,23 @@ table.t .r{text-align:right}
 .prod .f label{font-size:12px}
 .grow,.bar2{cursor:pointer}.grow:hover{background:var(--hover)}
 .swc{position:relative}
+.swc .tex.ico{background:linear-gradient(180deg,var(--panel2),var(--hover));display:flex;align-items:center;justify-content:center}
+.swc .tex.ico::after{display:none}
+.fsv{width:112px;height:66px;overflow:visible}
+.fsv .w{fill:var(--panel);stroke:var(--ink2);stroke-width:1.6}
+.fsv .p{fill:var(--g4);stroke:var(--g2);stroke-width:1.6}
+.fsv .l{fill:none;stroke:var(--ink2);stroke-width:1.6;stroke-linecap:round}
+.fsv .h,.fsv .h *{fill:var(--wood);stroke:none}
+.fsv>circle:not([class]){fill:var(--hover);stroke:var(--ink2);stroke-width:1.2}
+.fgc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.fgc button{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink2);font:inherit;font-size:13px;font-weight:500;cursor:pointer}
+.fgc button em{font-style:normal;color:var(--ink3);font-size:12px}
+.fgc button:hover{border-color:var(--line2);color:var(--ink)}
+.fgc button.on{background:var(--g1);border-color:var(--g1);color:var(--panel)}
+.fgc button.on em{color:inherit;opacity:.75}
+.fgh{display:flex;align-items:baseline;gap:8px;margin:22px 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
+.fgh:first-of-type{margin-top:4px}
+.fgh span{font-size:12px;font-weight:500;color:var(--ink3)}
 .swc .tex.roll{background:linear-gradient(180deg,var(--panel2),var(--hover));display:flex;align-items:center;justify-content:center;overflow:hidden}
 .swc .tex.roll::after{display:none}
 .swc .tex.roll i{position:relative;z-index:1;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,var(--panel2) 0 13px,rgba(0,0,0,.18) 13px 15px,transparent 15px),repeating-radial-gradient(circle,rgba(0,0,0,var(--go,.07)) 0 1px,transparent 1px 4px),var(--tc);box-shadow:0 2px 6px rgba(16,32,28,.18),inset 0 0 0 1px rgba(0,0,0,.08);margin-left:-56px}
