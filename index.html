@@ -303,7 +303,7 @@ table.t .r{text-align:right}
 .mtop{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:6;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));background:var(--side);color:var(--on)}
 .mtop .wm{width:104px}
 main{padding:18px max(16px,env(safe-area-inset-right,0px)) calc(150px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-.tabbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+.tabbar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
 .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;white-space:nowrap;overflow:hidden;font-weight:500;padding:5px 0;color:var(--ink3);border-radius:8px}
 .tabbar a.on{color:var(--g1)}
 .tabbar a.on svg{stroke-width:2.1}
@@ -369,6 +369,14 @@ table.t th,table.t td{padding:9px 10px}
 @media(max-width:1180px){.ctrgrid{grid-template-columns:minmax(0,1fr)}.ctrform{position:static;max-height:none;overflow:visible}}
 @media(max-width:860px){.sheet.ctr{padding:28px 22px 36px;width:auto}.cprow{grid-template-columns:62px minmax(0,1fr) 128px 24px;padding:8px 12px}}
 @media(max-width:860px){.login{grid-template-columns:minmax(0,1fr)}.login .art{display:none}}
+
+/* financeiro */
+.kv span.nob::before{display:none}
+.finb{height:30px;padding:0 11px;font-size:13px}
+.finob{display:grid;grid-template-columns:300px minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:1180px){.finob{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:430px){.tabbar a{font-size:9.5px;letter-spacing:-.02em}}
+@media(max-width:600px){.finr{flex-wrap:wrap}.finr .t{flex:1 1 40%}.finr .finb{margin-left:auto}}
 
 /* esquema de montagem */
 .ckl{display:flex;gap:8px;align-items:center;font-size:13.5px;margin-top:12px;cursor:pointer}.ckl input{width:18px;height:18px}
